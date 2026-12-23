@@ -88,7 +88,7 @@ body.has-dock{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))!import
 <div class="section"><h2><span class="icon">🍽️</span> Eat &amp; Coffee</h2><div id="food-content"></div></div>
 <div class="section"><h2><span class="icon">💡</span> Atlas tip</h2><div class="tip" id="tip-content" style="margin:0"></div></div>
 
-<div class="footer">Atlas · CES 2027 Jan 5–8 · last updated Tue Dec 22, 2026 · <a href="./">full briefing</a></div>
+<div class="footer">Atlas · CES 2027 Jan 5–8 · last updated Wed Dec 23, 2026 · <a href="./">full briefing</a></div>
 
 <nav class="dock" aria-label="Quick actions">
   <a class="primary" href="./">📖 Briefing</a>
@@ -131,13 +131,16 @@ var TRIP = {
     {
       date: '2027-01-06', label: 'Day 2 · Floor opens',
       weather: { hi: 58, lo: 40, icon: '📊', rain: null, normal: true },
-      pills: [ { text: '🎤 8:30 AM State of the Industry', cls: 'good' }, { text: '🏟️ Floor 10 AM–6 PM', cls: 'good' }, { text: '🥩 Golden Steer', cls: 'good' } ],
+      pills: [ { text: '🎤 8:30 AM State of the Industry', cls: 'good' }, { text: '🏟️ Floor 10 AM–6 PM', cls: 'good' }, { text: '🦾 Digit 5 premiere 10:30 AM', cls: 'warn' }, { text: '🥩 Golden Steer', cls: 'good' } ],
       timeline: [
         { time: '7:30 AM', text: '🚌 CES shuttle from the Grand Garden Entrance, or monorail' },
         { time: '8:30 AM', text: '🎤 CTA State of the Industry + Warner Music Group CEO Robert Kyncl · Palazzo Ballroom' },
+        { time: '10:30 AM', text: '🦾 (option) <strong>Agility Digit 5 world premiere</strong> · LVCC North Hall 10502 — inside your 10:00 AM Robot Navigation hold' },
         { time: '10:40 AM', text: '🎤 (option) Qualcomm\u2019s Cristiano Amon · CES Foundry keynote, Fontainebleau — 25 min, ends before your 12:00 session' },
         { time: '12:00 PM', text: '🏛️ Energy Secretary Chris Wright · technology, energy and infrastructure · Great Minds Stage, LVCC West Hall — 25 min, in the gap before your 1:00 PM McKinsey/Siemens hold' },
         { time: '10 AM–6 PM', text: '🏟️ LVCC West Hall first (mobility · Waymo 3741 · Caterpillar 4600), then Central' },
+        { time: '1:00 PM', text: '🏛️ (option) "AI in the Workforce: Expanding Opportunity" · North Hall N258 — same hour as your McKinsey/Siemens hold' },
+        { time: '3:20 PM', text: '🏛️ (option) "AI is Rebuilding Health Care. Is Policy Ready?" · North Hall N258 — overlaps your 3 PM Oshkosh hold' },
         { time: '5:00 PM', text: '🎤 (option) Lenovo Tech World @ CES at Sphere — separate ticket, same hour as your Oshkosh AMR hold; it streams free on live.ces.tech' },
         { time: 'Dinner', text: '🥩 Golden Steer, 308 W Sahara · last seating 9:45' }
       ],
@@ -158,7 +161,7 @@ var TRIP = {
         { time: '8:15 AM', text: '📲 Southwest check-in opens for the flight home' },
         { time: '9 AM–6 PM', text: '🏟️ Venetian Expo (Eureka Park startups) + C Space at ARIA' },
         { time: '10:00 AM', text: '⚖️ (option) FTC Chair Andrew Ferguson · LVCC West Hall Level 2, W232 — same hour as the 10 AM Epiroc demo, which runs again at 1 PM' },
-        { time: '2:00 PM', text: '🏛️ (option) Transportation Secretary Sean Duffy · Great Minds Stage, LVCC West Hall' },
+        { time: '2:00 PM', text: '🏛️ (option) Transportation Secretary Sean Duffy + Nevada Gov.-elect Aaron Ford · Great Minds Stage, LVCC West Hall (schedule page says W232, Level 2)' },
         { time: '6:30 PM', text: '🏒 Golden Knights vs Wild, T-Mobile Arena (0.6 mi walk) · or 🎸 11th Street Records (to 7 PM)' },
         { time: 'Night', text: '🧳 Pack, settle the folio, two alarms' }
       ],
